@@ -1,0 +1,4 @@
+{
+  "@chainlink/contracts@1.5.0/src/v0.8/shared/interfaces/AggregatorV3Interface.sol": ".deps/npm/@chainlink/contracts@1.5.0/src/v0.8/shared/interfaces/AggregatorV3Interface.sol",
+  "@chainlink/contracts@2.0.0/src/v0.8/shared/interfaces/AggregatorV3Interface.sol": ".deps/npm/@chainlink/contracts@2.0.0/src/v0.8/shared/interfaces/AggregatorV3Interface.sol"
+}
